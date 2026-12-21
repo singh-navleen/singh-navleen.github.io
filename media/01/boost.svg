@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'IBM Plex Sans',Arial,sans-serif">
+<rect width="960" height="540" fill="#FAFAF7"/>
+<text x="480" y="172" text-anchor="middle" font-size="28" font-weight="600" fill="#1A1014">Peak boost, first hose replaced</text>
+<text x="220" y="242" text-anchor="end" font-size="26" fill="#5A5058">Before</text>
+<rect x="242" y="202" width="374" height="62" fill="#B9AFA6"/>
+<text x="634" y="244" font-size="30" font-weight="600" fill="#1A1014">1797 hPa</text>
+<text x="220" y="322" text-anchor="end" font-size="26" fill="#5A5058">After</text>
+<rect x="242" y="282" width="440" height="62" fill="#C4852A"/>
+<text x="700" y="324" font-size="30" font-weight="600" fill="#1A1014">2114 hPa</text>
+<rect x="240" y="192" width="2" height="162" fill="#1A1014"/>
+<text x="480" y="394" text-anchor="middle" font-size="22" fill="#5A5058">Logged with OBDeleven, 2012 VW Passat TDI</text>
+</svg>
