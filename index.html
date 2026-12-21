@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navleen Singh — Mechatronic Systems Engineer</title>
+    <title>Navleen Singh — Mechatronic Systems Engineering Student</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -95,7 +95,6 @@
         .dom-ind { background:rgba(44,15,24,0.07); color:var(--maroon3); }
         .dom-robot { background:rgba(20,80,50,0.08); color:#1A5035; }
         .dom-soft { background:rgba(60,50,100,0.08); color:#3C3264; }
-        .dom-mech { background:rgba(100,50,10,0.08); color:#643210; }
         .proj-num { font-size:10px; color:var(--text3); letter-spacing:1px; font-family:'IBM Plex Mono',monospace; }
         .proj-title { font-family:'Bebas Neue',sans-serif; font-size:20px; letter-spacing:1px; margin-bottom:10px; color:var(--text); line-height:1.2; }
         .proj-desc { font-size:13px; color:var(--text2); line-height:1.8; margin-bottom:14px; font-weight:300; }
@@ -169,7 +168,8 @@
         @media(max-width:960px){
             nav { padding:14px 24px; }
             .nav-links li:not(:last-child) { display:none; }
-            .hero { grid-template-columns:1fr; }
+            .hero { grid-template-columns:minmax(0,1fr); }
+            .hero-tagline { max-width:100%; }
             .hero-right { display:none; }
             .hero-left { padding:100px 24px 60px; }
             section { padding:72px 24px; }
@@ -178,7 +178,11 @@
             .skills-grid { grid-template-columns:1fr 1fr; }
             footer { flex-direction:column; gap:8px; text-align:center; padding:20px 24px; }
         }
-        @media(max-width:600px){ .skills-grid { grid-template-columns:1fr; } }
+        @media(max-width:600px){
+            .skills-grid { grid-template-columns:1fr; }
+            .hero-stats { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+            .h-stat { padding-right:0; margin-right:0; border-right:none; }
+        }
     </style>
 </head>
 <body>
@@ -188,22 +192,22 @@
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#certifications" class="nav-cta">Certification</a></li>
     </ul>
 </nav>
 <div class="hero" id="home">
     <div class="hero-left">
-        <p class="hero-eyebrow">BASc Mechatronic Systems Engineering · SFU · Co-op 2026</p>
+        <p class="hero-eyebrow">BASc Mechatronic Systems Engineering · SFU · Co-op 2027</p>
         <div class="hero-name"><div class="l1">NAVLEEN</div><div class="l2">SINGH</div></div>
-        <p class="hero-tagline">Building at the intersection of mechanical systems, embedded controls, and industrial automation. From SolidWorks assemblies to CAN bus firmware — I work across the full hardware stack.</p>
+        <p class="hero-tagline">Second-year Mechatronic Systems Engineering student working across industrial automation, robotics and electromechanical fault diagnosis.</p>
         <div class="hero-btns">
             <a href="#projects" class="btn-p">View Projects</a>
             <a href="https://linkedin.com/in/singh-navleen" target="_blank" class="btn-g">LinkedIn</a>
             <a href="#contact" class="btn-g">Contact</a>
         </div>
         <div class="hero-stats">
-            <div class="h-stat"><div class="h-stat-n">8+</div><div class="h-stat-l">Projects</div></div>
-            <div class="h-stat"><div class="h-stat-n">5</div><div class="h-stat-l">Industries</div></div>
+            <div class="h-stat"><div class="h-stat-n">7</div><div class="h-stat-l">Projects</div></div>
+            <div class="h-stat"><div class="h-stat-n">4</div><div class="h-stat-l">Project Areas</div></div>
             <div class="h-stat"><div class="h-stat-n">5</div><div class="h-stat-l">Languages</div></div>
             <div class="h-stat"><div class="h-stat-n">SMSCP</div><div class="h-stat-l">Certified</div></div>
         </div>
@@ -214,14 +218,13 @@
                 <img src="profile.jpg" alt="Navleen Singh">
             </div>
             <div class="photo-name">Navleen Singh</div>
-            <div class="photo-role">Mechatronic Systems Engineer</div>
+            <div class="photo-role">Mechatronic Systems Engineering Student</div>
         </div>
-        <p class="domain-header">Industries I work in</p>
-        <div class="domain-row top"><span class="d-icon">⚙️</span><div><div class="d-name">Automotive</div><div class="d-sub">CAN Bus · ECU · Diagnostics</div></div><span class="d-badge">3 projects</span></div>
+        <p class="domain-header">Project areas</p>
+        <div class="domain-row top"><span class="d-icon">⚙️</span><div><div class="d-name">Automotive</div><div class="d-sub">Diagnostics · Electrical · Data logging</div></div><span class="d-badge">3 projects</span></div>
         <div class="domain-row"><span class="d-icon">🏭</span><div><div class="d-name">Industrial Automation</div><div class="d-sub">PLC · TIA Portal · Festo</div></div><span class="d-badge">2 projects</span></div>
-        <div class="domain-row"><span class="d-icon">🤖</span><div><div class="d-name">Robotics</div><div class="d-sub">CV · IK · Firmware</div></div><span class="d-badge">1 project</span></div>
-        <div class="domain-row"><span class="d-icon">🔧</span><div><div class="d-name">Mechanical Design</div><div class="d-sub">SolidWorks · FMEA</div></div><span class="d-badge">2 projects</span></div>
-        <div class="domain-row"><span class="d-icon">💻</span><div><div class="d-name">Software & Firmware</div><div class="d-sub">Embedded C · Python</div></div><span class="d-badge">2 projects</span></div>
+        <div class="domain-row"><span class="d-icon">🤖</span><div><div class="d-name">Robotics</div><div class="d-sub">Computer vision · Inverse kinematics · PID</div></div><span class="d-badge">1 project</span></div>
+        <div class="domain-row"><span class="d-icon">💻</span><div><div class="d-name">Software</div><div class="d-sub">C · C++ · Python</div></div><span class="d-badge">2 projects</span></div>
     </div>
 </div>
 <section id="about">
@@ -230,13 +233,13 @@
         <h2 class="sec-title">About Me</h2>
         <div class="about-grid">
             <div class="about-text fade-up">
-                <p>Second-year Mechatronic Systems Engineering student at Simon Fraser University, enrolled in the mandatory co-op program and targeting a Fall 2026 work term in automotive, aerospace, or industrial automation.</p>
-                <p>I approach engineering the same way whether I am designing a SolidWorks assembly, commissioning a Siemens PLC station, or diagnosing a fault on a live vehicle network. I hold a Siemens Mechatronic Systems Certification (SMSCP Assistant, May 2026), which involved hands-on commissioning of real industrial hardware across electrical, pneumatic, hydraulic, and PLC domains.</p>
-                <p>Outside of engineering I referee competitive soccer across six BC leagues and was selected for the 2026 BC Soccer RPP Provincial Program.</p>
+                <p>Second-year Mechatronic Systems Engineering student at Simon Fraser University, expected to graduate in April 2029. I am enrolled in the mandatory co-op program and looking for Summer 2027 and Fall 2027 work terms in automation, testing and automotive engineering.</p>
+                <p>I have programmed and commissioned a Siemens PLC station, built a vision-guided robot, and diagnosed and repaired faults on my own car using measured data. I hold the Siemens Mechatronic Systems Certification (SMSCP Assistant, May 2026).</p>
+                <p>Outside of engineering I have refereed competitive soccer for 8 years across six BC leagues and was selected for the 2026 BC Soccer Referee Provincial Program.</p>
             </div>
             <div class="stat-col fade-up">
-                <div class="stat"><div class="stat-n">8+</div><div class="stat-l">Engineering Projects</div></div>
-                <div class="stat"><div class="stat-n">5</div><div class="stat-l">Industries</div></div>
+                <div class="stat"><div class="stat-n">7</div><div class="stat-l">Engineering Projects</div></div>
+                <div class="stat"><div class="stat-n">4</div><div class="stat-l">Project Areas</div></div>
                 <div class="stat"><div class="stat-n">5</div><div class="stat-l">Languages Spoken</div></div>
                 <div class="stat"><div class="stat-n">SFU</div><div class="stat-l">BASc Mechatronics</div></div>
             </div>
@@ -251,81 +254,71 @@
             <button class="filter-btn" onclick="filterProjects('automotive',this)">Automotive</button>
             <button class="filter-btn" onclick="filterProjects('industrial',this)">Industrial</button>
             <button class="filter-btn" onclick="filterProjects('robotics',this)">Robotics</button>
-            <button class="filter-btn" onclick="filterProjects('mechanical',this)">Mechanical</button>
             <button class="filter-btn" onclick="filterProjects('software',this)">Software</button>
             <button class="filter-btn active" onclick="filterProjects('all',this)">All</button>
         </div>
         <div class="proj-grid">
-            <div class="proj-card fade-up" data-project="01" onclick="openProject('01')" data-cat="mechanical">
+            <div class="proj-card fade-up" data-project="01" onclick="openProject('01')" data-cat="automotive">
                 <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
                 <div class="proj-body">
-                    <div class="proj-top"><span class="proj-domain dom-mech">Mechanical</span><span class="proj-num">01</span></div>
-                    <h3 class="proj-title">Modular Braille Cell</h3>
-                    <p class="proj-desc">Led a 5-person team through the full design cycle for a low-cost modular braille cell. Finalized a servo-driven cam-and-pinion mechanism after iterating through pneumatic membrane and solenoid concepts, modelled the complete assembly in SolidWorks with dimensioned drawings and a full bill of materials, and reached an under-$50-per-cell unit cost against $7,000 to $24,000 commercial units. Each cell runs standalone or stacks to display multiple characters at once.</p>
-                    <div class="tags"><span class="tag">SolidWorks</span><span class="tag">Mechanical Design</span><span class="tag">Gears</span><span class="tag">3D Printing</span><span class="tag">Assistive Tech</span></div>
+                    <div class="proj-top"><span class="proj-domain dom-auto">Automotive</span><span class="proj-num">01</span></div>
+                    <h3 class="proj-title">Turbo Boost Fault Diagnosis &amp; Repair</h3>
+                    <p class="proj-desc">Logged boost data with OBDeleven on a 2012 VW Passat TDI to investigate recurring underboost faults. Ruled out the turbo actuator, which tracked its command within 1%, and traced the cause to charge air leaks. Replaced both charge air hoses after checking fit with calipers. The first replacement raised peak boost from 1797 to 2114 hPa.</p>
+                    <div class="tags"><span class="tag">OBDeleven</span><span class="tag">Data Logging</span><span class="tag">Root Cause Analysis</span><span class="tag">Turbo Systems</span></div>
                 </div>
             </div>
-            <div class="proj-card fade-up" data-project="02" onclick="openProject('02')" data-cat="automotive">
+            <div class="proj-card fade-up" data-project="02" onclick="openProject('02')" data-cat="robotics">
                 <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
                 <div class="proj-body">
-                    <div class="proj-top"><span class="proj-domain dom-auto">Automotive</span><span class="proj-num">02</span></div>
-                    <h3 class="proj-title">CAN Bus Vehicle Data Logger</h3>
-                    <p class="proj-desc">Designed a hardware data logger using an MCP2515 CAN transceiver over SPI. Wrote embedded C firmware implementing full OBD-II Mode 01 PID request-response cycles at 500 kbps, parsing engine load, boost pressure, EGT, and injection timing to timestamped CSV logs on SD card.</p>
-                    <div class="tags"><span class="tag">Embedded C</span><span class="tag">CAN Bus</span><span class="tag">OBD-II</span><span class="tag">MCP2515</span><span class="tag">SPI</span></div>
-                </div>
-            </div>
-            <div class="proj-card fade-up" data-project="03" onclick="openProject('03')" data-cat="robotics">
-                <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
-                <div class="proj-body">
-                    <div class="proj-top"><span class="proj-domain dom-robot">Robotics</span><span class="proj-num">03</span></div>
+                    <div class="proj-top"><span class="proj-domain dom-robot">Robotics</span><span class="proj-num">02</span></div>
                     <h3 class="proj-title">Autonomous Robotics — CV &amp; Inverse Kinematics</h3>
                     <p class="proj-desc">Built a full autonomous robot on Raspberry Pi: PID line following via OpenCV, YOLOX object detection (C++ inference over FIFO IPC), and a pick-and-place arm using inverse kinematics. Benchmarked three model sizes for embedded deployment and implemented shape classification using Otsu thresholding.</p>
                     <div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">YOLOX</span><span class="tag">C++</span><span class="tag">Raspberry Pi</span></div>
                 </div>
             </div>
-            <div class="proj-card fade-up" data-project="04" onclick="openProject('04')" data-cat="industrial">
+            <div class="proj-card fade-up" data-project="03" onclick="openProject('03')" data-cat="industrial">
                 <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
                 <div class="proj-body">
-                    <div class="proj-top"><span class="proj-domain dom-ind">Industrial</span><span class="proj-num">04</span></div>
+                    <div class="proj-top"><span class="proj-domain dom-ind">Industrial</span><span class="proj-num">03</span></div>
                     <h3 class="proj-title">Siemens PLC Station Programming</h3>
                     <p class="proj-desc">Programmed a Siemens automation station from scratch in TIA Portal: symbol table with tagged I/O addresses, ladder logic for sequential step control and interlock conditions, and function block diagrams for pneumatic sequencing. Commissioned on physical Festo hardware and validated fault detection across all states.</p>
                     <div class="tags"><span class="tag">TIA Portal</span><span class="tag">Ladder Logic</span><span class="tag">Festo</span><span class="tag">PLC</span><span class="tag">FBD</span></div>
+                </div>
+            </div>
+            <div class="proj-card fade-up" data-project="04" onclick="openProject('04')" data-cat="automotive">
+                <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
+                <div class="proj-body">
+                    <div class="proj-top"><span class="proj-domain dom-auto">Automotive</span><span class="proj-num">04</span></div>
+                    <h3 class="proj-title">Vehicle Audio System Rebuild</h3>
+                    <p class="proj-desc">Designed the full power distribution system for a 320W RMS 4-channel amplifier install: wire sizing, fuse selection, chassis ground verification, and RCA routing to eliminate inductive EMI coupling. Integrated remote turn-on through a factory interface decoder on the vehicle's CAN bus. Diagnosed inconsistent channel output by isolating a defective RCA cable as the root cause.</p>
+                    <div class="tags"><span class="tag">Power Systems</span><span class="tag">CAN Bus</span><span class="tag">Fault Diagnosis</span><span class="tag">EMI</span><span class="tag">Automotive</span></div>
                 </div>
             </div>
             <div class="proj-card fade-up" data-project="05" onclick="openProject('05')" data-cat="automotive">
                 <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
                 <div class="proj-body">
                     <div class="proj-top"><span class="proj-domain dom-auto">Automotive</span><span class="proj-num">05</span></div>
-                    <h3 class="proj-title">Vehicle Audio System Rebuild</h3>
-                    <p class="proj-desc">Designed the full power distribution system for a 320W RMS 4-channel amplifier install: wire sizing, fuse selection, chassis ground verification, and RCA routing to eliminate inductive EMI coupling. Integrated remote turn-on through the factory CAN bus decoder. Diagnosed inconsistent channel output by isolating a defective RCA cable as the root cause.</p>
-                    <div class="tags"><span class="tag">Power Systems</span><span class="tag">CAN Bus</span><span class="tag">Fault Diagnosis</span><span class="tag">EMI</span><span class="tag">Automotive</span></div>
-                </div>
-            </div>
-            <div class="proj-card fade-up" data-project="06" onclick="openProject('06')" data-cat="automotive">
-                <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
-                <div class="proj-body">
-                    <div class="proj-top"><span class="proj-domain dom-auto">Automotive</span><span class="proj-num">06</span></div>
                     <h3 class="proj-title">Charging System Diagnosis &amp; Repair</h3>
                     <p class="proj-desc">Diagnosed a charging system failure using structured electrical troubleshooting: battery voltage comparisons at rest vs. running, fuse continuity testing to rule out supply-side faults, and direct B+ measurement under load to isolate the alternator as the failed component. Validated the repair with post-install measurements.</p>
                     <div class="tags"><span class="tag">Diagnostics</span><span class="tag">Multimeter</span><span class="tag">Electrical Systems</span><span class="tag">Automotive</span></div>
                 </div>
             </div>
-            <div class="proj-card fade-up" data-project="07" onclick="openProject('07')" data-cat="industrial">
+            <div class="proj-card fade-up" data-project="06" onclick="openProject('06')" data-cat="industrial">
                 <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
                 <div class="proj-body">
-                    <div class="proj-top"><span class="proj-domain dom-ind">Industrial</span><span class="proj-num">07</span></div>
+                    <div class="proj-top"><span class="proj-domain dom-ind">Industrial</span><span class="proj-num">06</span></div>
                     <h3 class="proj-title">Electropneumatic Control Systems</h3>
                     <p class="proj-desc">Designed, built, and tested direct and indirect electropneumatic control circuits using double-solenoid DCVs, relay logic modules, and magnetic reed switches. Validated all designs in FluidSIM before physical implementation on Festo hardware. Documented a complete station with BOM and I/O table for PLC integration.</p>
                     <div class="tags"><span class="tag">FluidSIM</span><span class="tag">DCV</span><span class="tag">Relay Logic</span><span class="tag">Festo</span><span class="tag">Electropneumatics</span></div>
                 </div>
             </div>
-            <div class="proj-card fade-up" data-project="08" onclick="openProject('08')" data-cat="software">
+            <div class="proj-card fade-up" data-project="07" onclick="openProject('07')" data-cat="software">
                 <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
                 <div class="proj-body">
-                    <div class="proj-top"><span class="proj-domain dom-soft">Software</span><span class="proj-num">08</span></div>
+                    <div class="proj-top"><span class="proj-domain dom-soft">Software</span><span class="proj-num">07</span></div>
                     <h3 class="proj-title">Snake Game — Modular C / SDL2</h3>
-                    <p class="proj-desc">Implemented the snake body as a singly linked list with dynamic memory allocation, zero heap leaks, and full self-collision detection. Built the core game engine including the main event loop, 4-state state machine, and input handling. Structured across dedicated modules for logic, physics, and rendering in a 4-person codebase.</p>
-                    <div class="tags"><span class="tag">C</span><span class="tag">SDL2</span><span class="tag">Linked List</span><span class="tag">State Machine</span><span class="tag">Memory Safety</span></div>
+                    <p class="proj-desc">Co-developed a modular game in C and SDL2 as a 3-person team. The snake body is a singly linked list with dynamic memory allocation and self-collision detection, driven by a main event loop, input handling and a 4-state state machine. The code is split into logic, physics and rendering modules.</p>
+                    <div class="tags"><span class="tag">C</span><span class="tag">SDL2</span><span class="tag">Linked List</span><span class="tag">State Machine</span><span class="tag">Dynamic Memory</span></div>
                 </div>
             </div>
         </div>
@@ -336,12 +329,12 @@
         <p class="sec-label">Capabilities</p>
         <h2 class="sec-title">Skills</h2>
         <div class="skills-grid">
-            <div class="skill-group fade-up"><p class="skill-group-title">Software & CAD</p><ul class="skill-list"><li>SolidWorks</li><li>FluidSIM</li><li>TIA Portal (Siemens)</li><li>MATLAB</li><li>Arduino IDE</li></ul></div>
-            <div class="skill-group fade-up"><p class="skill-group-title">Programming</p><ul class="skill-list"><li>C / Embedded C</li><li>Python</li><li>C++</li><li>SDL2</li><li>OpenCV / YOLOX</li></ul></div>
-            <div class="skill-group fade-up"><p class="skill-group-title">Electrical & Hardware</p><ul class="skill-list"><li>CAN Bus / OBD-II</li><li>Electropneumatics</li><li>Festo Industrial Systems</li><li>Multimeter / Oscilloscope</li><li>SPI / Serial Protocols</li></ul></div>
-            <div class="skill-group fade-up"><p class="skill-group-title">Automotive Diagnostics</p><ul class="skill-list"><li>OBDeleven / VCDS</li><li>CAN Bus Analysis</li><li>ECU Calibration Maps</li><li>Fault Code Diagnosis</li></ul></div>
+            <div class="skill-group fade-up"><p class="skill-group-title">Software & CAD</p><ul class="skill-list"><li>TIA Portal (Siemens)</li><li>FluidSIM</li><li>MATLAB</li><li>Multisim</li><li>Excel</li><li>SolidWorks (introductory)</li></ul></div>
+            <div class="skill-group fade-up"><p class="skill-group-title">Programming</p><ul class="skill-list"><li>C</li><li>Python</li><li>C++</li><li>SDL2</li><li>OpenCV / YOLOX</li></ul></div>
+            <div class="skill-group fade-up"><p class="skill-group-title">Electrical & Hardware</p><ul class="skill-list"><li>OBD-II</li><li>Electropneumatics</li><li>Festo Industrial Systems</li><li>Multimeter / Oscilloscope</li></ul></div>
+            <div class="skill-group fade-up"><p class="skill-group-title">Automotive Diagnostics</p><ul class="skill-list"><li>OBDeleven</li><li>Data Logging</li><li>Fault Code Diagnosis</li><li>Root Cause Analysis</li></ul></div>
             <div class="skill-group fade-up"><p class="skill-group-title">Languages</p><ul class="skill-list"><li>English (Full Professional)</li><li>Italian (Native)</li><li>Punjabi (Fluent)</li><li>Hindi (Conversational)</li><li>French (Conversational)</li></ul></div>
-            <div class="skill-group fade-up"><p class="skill-group-title">Platforms</p><ul class="skill-list"><li>Raspberry Pi</li><li>Siemens S7 PLCs</li><li>MCP2515 / SPI</li><li>GitHub / Git</li></ul></div>
+            <div class="skill-group fade-up"><p class="skill-group-title">Platforms</p><ul class="skill-list"><li>Raspberry Pi</li><li>Siemens S7 PLCs</li><li>Linux</li><li>GitHub / Git</li></ul></div>
         </div>
     </div>
 </section>
@@ -378,10 +371,11 @@
     <div class="container">
         <p class="contact-eyebrow">Get in Touch</p>
         <h2 class="contact-title">Let's Work<br>Together</h2>
-        <p class="contact-sub">Open to co-op opportunities in automotive, aerospace, and industrial automation for Fall 2026.</p>
+        <p class="contact-sub">Open to co-op opportunities in automation, testing and automotive engineering for Summer 2027 and Fall 2027.</p>
         <div class="contact-btns">
             <a href="mailto:navleen.singh@sfu.ca" class="btn-p">navleen.singh@sfu.ca</a>
             <a href="https://linkedin.com/in/singh-navleen" target="_blank" class="btn-g">LinkedIn</a>
+            <a href="Navleen_Singh.pdf" target="_blank" class="btn-g">Certification ↗</a>
         </div>
     </div>
 </section>
@@ -444,68 +438,60 @@
     // Supported photo types: jpg, png, webp. Supported video: mp4.
     const projectData = {
         "01": {
-            domain: "Mechanical", domainClass: "dom-mech",
-            title: "Modular Braille Cell",
-            desc: "Led a 5-person team through the full design cycle for a low-cost modular braille cell. Finalized a servo-driven cam-and-pinion mechanism after iterating through pneumatic membrane and solenoid concepts, modelled the complete assembly in SolidWorks with dimensioned drawings and a full bill of materials, and reached an under-$50-per-cell unit cost against $7,000 to $24,000 commercial units. Each cell runs standalone or stacks to display multiple characters at once.",
-            tags: ["SolidWorks","Mechanical Design","Gears","3D Printing","Assistive Tech"],
-            photos: ["media/01/photo1.jpg","media/01/photo2.jpg","media/01/photo3.jpg","media/01/photo4.jpg","media/01/photo5.jpg"],
+            domain: "Automotive", domainClass: "dom-auto",
+            title: "Turbo Boost Fault Diagnosis & Repair",
+            desc: "Logged boost data with OBDeleven on a 2012 VW Passat TDI to investigate recurring underboost faults. Ruled out the turbo actuator, which tracked its command within 1%, and traced the cause to charge air leaks. Replaced both charge air hoses after checking fit with calipers. The first replacement raised peak boost from 1797 to 2114 hPa.",
+            tags: ["OBDeleven","Data Logging","Root Cause Analysis","Turbo Systems"],
+            photos: ["media/01/boost.svg"],
             videos: []
         },
         "02": {
-            domain: "Automotive", domainClass: "dom-auto",
-            title: "CAN Bus Vehicle Data Logger",
-            desc: "Designed a hardware data logger using an MCP2515 CAN transceiver over SPI. Wrote embedded C firmware implementing full OBD-II Mode 01 PID request-response cycles at 500 kbps, parsing engine load, boost pressure, EGT, and injection timing to timestamped CSV logs on SD card.",
-            tags: ["Embedded C","CAN Bus","OBD-II","MCP2515","SPI"],
-            photos: ["media/02/photo1.jpg","media/02/photo2.jpg","media/02/photo3.jpg"],
-            videos: ["media/02/video1.mp4"]
-        },
-        "03": {
             domain: "Robotics", domainClass: "dom-robot",
             title: "Autonomous Robotics — CV & Inverse Kinematics",
             desc: "Built a full autonomous robot on Raspberry Pi: PID line following via OpenCV, YOLOX object detection (C++ inference over FIFO IPC), and a pick-and-place arm using inverse kinematics. Benchmarked three model sizes for embedded deployment and implemented shape classification using Otsu thresholding.",
             tags: ["Python","OpenCV","YOLOX","C++","Raspberry Pi"],
-            photos: ["media/03/photo1.jpg","media/03/photo2.jpg","media/03/photo3.jpg"],
-            videos: ["media/03/video1.mp4","media/03/video2.mp4"]
+            photos: ["media/02/photo1.jpg","media/02/photo2.jpg","media/02/photo3.jpg"],
+            videos: ["media/02/video1.mp4","media/02/video2.mp4"]
         },
-        "04": {
+        "03": {
             domain: "Industrial", domainClass: "dom-ind",
             title: "Siemens PLC Station Programming",
             desc: "Programmed a Siemens automation station from scratch in TIA Portal: symbol table with tagged I/O addresses, ladder logic for sequential step control and interlock conditions, and function block diagrams for pneumatic sequencing. Commissioned on physical Festo hardware and validated fault detection across all states.",
             tags: ["TIA Portal","Ladder Logic","Festo","PLC","FBD"],
-            photos: ["media/04/photo1.jpg","media/04/photo2.jpg","media/04/photo3.jpg"],
-            videos: ["media/04/video1.mp4"]
+            photos: ["media/03/photo1.jpg"],
+            videos: ["media/03/video1.mp4"]
         },
-        "05": {
+        "04": {
             domain: "Automotive", domainClass: "dom-auto",
             title: "Vehicle Audio System Rebuild",
-            desc: "Designed the full power distribution system for a 320W RMS 4-channel amplifier install: wire sizing, fuse selection, chassis ground verification, and RCA routing to eliminate inductive EMI coupling. Integrated remote turn-on through the factory CAN bus decoder. Diagnosed inconsistent channel output by isolating a defective RCA cable as the root cause.",
+            desc: "Designed the full power distribution system for a 320W RMS 4-channel amplifier install: wire sizing, fuse selection, chassis ground verification, and RCA routing to eliminate inductive EMI coupling. Integrated remote turn-on through a factory interface decoder on the vehicle's CAN bus. Diagnosed inconsistent channel output by isolating a defective RCA cable as the root cause.",
             tags: ["Power Systems","CAN Bus","Fault Diagnosis","EMI","Automotive"],
-            photos: ["media/05/photo1.jpg","media/05/photo2.jpg","media/05/photo3.jpg","media/05/photo4.jpg","media/05/photo5.jpg","media/05/photo6.jpg","media/05/photo7.jpg","media/05/photo8.jpg","media/05/photo9.jpg"],
-            videos: ["media/05/video1.mp4","media/05/video2.mp4"]
+            photos: ["media/04/photo1.jpg","media/04/photo2.jpg","media/04/photo3.jpg","media/04/photo4.jpg","media/04/photo5.jpg","media/04/photo6.jpg","media/04/photo7.jpg","media/04/photo8.jpg","media/04/photo9.jpg"],
+            videos: ["media/04/video1.mp4","media/04/video2.mp4"]
         },
-        "06": {
+        "05": {
             domain: "Automotive", domainClass: "dom-auto",
             title: "Charging System Diagnosis & Repair",
             desc: "Diagnosed a charging system failure using structured electrical troubleshooting: battery voltage comparisons at rest vs. running, fuse continuity testing to rule out supply-side faults, and direct B+ measurement under load to isolate the alternator as the failed component. Validated the repair with post-install measurements.",
             tags: ["Diagnostics","Multimeter","Electrical Systems","Automotive"],
-            photos: ["media/06/photo1.jpg","media/06/photo2.jpg","media/06/photo3.jpg"],
+            photos: ["media/05/photo1.jpg","media/05/photo2.jpg","media/05/photo3.jpg"],
             videos: []
         },
-        "07": {
+        "06": {
             domain: "Industrial", domainClass: "dom-ind",
             title: "Electropneumatic Control Systems",
             desc: "Designed, built, and tested direct and indirect electropneumatic control circuits using double-solenoid DCVs, relay logic modules, and magnetic reed switches. Validated all designs in FluidSIM before physical implementation on Festo hardware. Documented a complete station with BOM and I/O table for PLC integration.",
             tags: ["FluidSIM","DCV","Relay Logic","Festo","Electropneumatics"],
-            photos: ["media/07/photo1.jpg","media/07/photo2.jpg","media/07/photo3.jpg"],
-            videos: ["media/07/video1.mp4","media/07/IMG_6343.mp4"]
+            photos: ["media/06/photo1.jpg","media/06/photo3.jpg"],
+            videos: ["media/06/video1.mp4","media/06/IMG_6343.mp4"]
         },
-        "08": {
+        "07": {
             domain: "Software", domainClass: "dom-soft",
             title: "Snake Game — Modular C / SDL2",
-            desc: "Implemented the snake body as a singly linked list with dynamic memory allocation, zero heap leaks, and full self-collision detection. Built the core game engine including the main event loop, 4-state state machine, and input handling. Structured across dedicated modules for logic, physics, and rendering in a 4-person codebase.",
-            tags: ["C","SDL2","Linked List","State Machine","Memory Safety"],
-                                        photos: ["media/08/snake_thumbnail.jpg","media/08/ai_update_snippet.png","media/08/linked_list_snippet.png"],
-                    videos: ["media/08/snake_ai_clip.mp4"]
+            desc: "Co-developed a modular game in C and SDL2 as a 3-person team. The snake body is a singly linked list with dynamic memory allocation and self-collision detection, driven by a main event loop, input handling and a 4-state state machine. The code is split into logic, physics and rendering modules.",
+            tags: ["C","SDL2","Linked List","State Machine","Dynamic Memory"],
+                                        photos: ["media/07/snake_thumbnail.jpg","media/07/ai_update_snippet.png","media/07/linked_list_snippet.png"],
+                    videos: ["media/07/snake_ai_clip.mp4"]
         }
     };
 
@@ -620,7 +606,7 @@
     });
 
     /* ===== Project card cover thumbnails ===== */
-    // Tries to load media/0X/photo1.jpg as the card's cover image.
+    // Uses the first photo in projectData as the card's cover image.
     // Falls back to the existing placeholder if not found.
     document.querySelectorAll('.proj-card').forEach(card => {
         const id = card.dataset.project;
