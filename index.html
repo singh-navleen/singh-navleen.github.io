@@ -94,6 +94,7 @@
         .dom-auto { background:rgba(196,133,42,0.1); color:var(--amber); }
         .dom-ind { background:rgba(44,15,24,0.07); color:var(--maroon3); }
         .dom-robot { background:rgba(20,80,50,0.08); color:#1A5035; }
+        .dom-sim { background:rgba(20,80,110,0.08); color:#14506E; }
         .dom-soft { background:rgba(60,50,100,0.08); color:#3C3264; }
         .proj-num { font-size:10px; color:var(--text3); letter-spacing:1px; font-family:'IBM Plex Mono',monospace; }
         .proj-title { font-family:'Bebas Neue',sans-serif; font-size:20px; letter-spacing:1px; margin-bottom:10px; color:var(--text); line-height:1.2; }
@@ -206,8 +207,8 @@
             <a href="#contact" class="btn-g">Contact</a>
         </div>
         <div class="hero-stats">
-            <div class="h-stat"><div class="h-stat-n">7</div><div class="h-stat-l">Projects</div></div>
-            <div class="h-stat"><div class="h-stat-n">4</div><div class="h-stat-l">Project Areas</div></div>
+            <div class="h-stat"><div class="h-stat-n">8</div><div class="h-stat-l">Projects</div></div>
+            <div class="h-stat"><div class="h-stat-n">5</div><div class="h-stat-l">Project Areas</div></div>
             <div class="h-stat"><div class="h-stat-n">5</div><div class="h-stat-l">Languages</div></div>
             <div class="h-stat"><div class="h-stat-n">SMSCP</div><div class="h-stat-l">Certified</div></div>
         </div>
@@ -225,6 +226,7 @@
         <div class="domain-row"><span class="d-icon">🏭</span><div><div class="d-name">Industrial Automation</div><div class="d-sub">PLC · TIA Portal · Festo</div></div><span class="d-badge">2 projects</span></div>
         <div class="domain-row"><span class="d-icon">🤖</span><div><div class="d-name">Robotics</div><div class="d-sub">Computer vision · Inverse kinematics · PID</div></div><span class="d-badge">1 project</span></div>
         <div class="domain-row"><span class="d-icon">💻</span><div><div class="d-name">Software</div><div class="d-sub">C · C++ · Python</div></div><span class="d-badge">2 projects</span></div>
+        <div class="domain-row"><span class="d-icon">📈</span><div><div class="d-name">Modelling & Simulation</div><div class="d-sub">MATLAB · Vibration · Model validation</div></div><span class="d-badge">1 project</span></div>
     </div>
 </div>
 <section id="about">
@@ -238,8 +240,8 @@
                 <p>Outside of engineering I have refereed competitive soccer for 8 years across six BC leagues and was selected for the 2026 BC Soccer Referee Provincial Program.</p>
             </div>
             <div class="stat-col fade-up">
-                <div class="stat"><div class="stat-n">7</div><div class="stat-l">Engineering Projects</div></div>
-                <div class="stat"><div class="stat-n">4</div><div class="stat-l">Project Areas</div></div>
+                <div class="stat"><div class="stat-n">8</div><div class="stat-l">Engineering Projects</div></div>
+                <div class="stat"><div class="stat-n">5</div><div class="stat-l">Project Areas</div></div>
                 <div class="stat"><div class="stat-n">5</div><div class="stat-l">Languages Spoken</div></div>
                 <div class="stat"><div class="stat-n">SFU</div><div class="stat-l">BASc Mechatronics</div></div>
             </div>
@@ -255,6 +257,7 @@
             <button class="filter-btn" onclick="filterProjects('industrial',this)">Industrial</button>
             <button class="filter-btn" onclick="filterProjects('robotics',this)">Robotics</button>
             <button class="filter-btn" onclick="filterProjects('software',this)">Software</button>
+            <button class="filter-btn" onclick="filterProjects('simulation',this)">Simulation</button>
             <button class="filter-btn active" onclick="filterProjects('all',this)">All</button>
         </div>
         <div class="proj-grid">
@@ -319,6 +322,15 @@
                     <h3 class="proj-title">Snake Game — Modular C / SDL2</h3>
                     <p class="proj-desc">Co-developed a modular game in C and SDL2 as a 3-person team. The snake body is a singly linked list with dynamic memory allocation and self-collision detection, driven by a main event loop, input handling and a 4-state state machine. The code is split into logic, physics and rendering modules.</p>
                     <div class="tags"><span class="tag">C</span><span class="tag">SDL2</span><span class="tag">Linked List</span><span class="tag">State Machine</span><span class="tag">Dynamic Memory</span></div>
+                </div>
+            </div>
+            <div class="proj-card fade-up" data-project="08" onclick="openProject('08')" data-cat="simulation">
+                <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
+                <div class="proj-body">
+                    <div class="proj-top"><span class="proj-domain dom-sim">Simulation</span><span class="proj-num">08</span></div>
+                    <h3 class="proj-title">OSCAR Digital Twin — MATLAB</h3>
+                    <p class="proj-desc">Worked in a four-person SFU team (MSE 281, December 2026) to build a MATLAB model of a lab cart held between two springs, from free-body diagram to equations of motion. Fitted on one lab trial, it predicted the second peak of a separate trial within 2.1% with stiff springs. With light springs the linear model missed by 24 to 45%, and adding dry friction cut its fit error by up to 62%.</p>
+                    <div class="tags"><span class="tag">MATLAB</span><span class="tag">System Modelling</span><span class="tag">Vibration</span><span class="tag">Model Validation</span></div>
                 </div>
             </div>
         </div>
@@ -492,6 +504,14 @@
             tags: ["C","SDL2","Linked List","State Machine","Dynamic Memory"],
                                         photos: ["media/07/snake_thumbnail.jpg","media/07/ai_update_snippet.png","media/07/linked_list_snippet.png"],
                     videos: ["media/07/snake_ai_clip.mp4"]
+        },
+        "08": {
+            domain: "Simulation", domainClass: "dom-sim",
+            title: "OSCAR Digital Twin — MATLAB",
+            desc: "Worked in a four-person SFU team (MSE 281, December 2026) to build a MATLAB model of a lab cart held between two springs, from free-body diagram to equations of motion. Fitted on one lab trial, it predicted the second peak of a separate trial within 2.1% with stiff springs. With light springs the linear model missed by 24 to 45%, and adding dry friction cut its fit error by up to 62%.",
+            tags: ["MATLAB","System Modelling","Vibration","Model Validation"],
+            photos: ["media/08/photo1.jpg","media/08/photo2.jpg","media/08/photo3.jpg","media/08/photo4.jpg"],
+            videos: []
         }
     };
 
