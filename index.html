@@ -261,13 +261,13 @@
             <button class="filter-btn active" onclick="filterProjects('all',this)">All</button>
         </div>
         <div class="proj-grid">
-            <div class="proj-card fade-up" data-project="01" onclick="openProject('01')" data-cat="automotive">
+            <div class="proj-card fade-up" data-project="01" onclick="openProject('01')" data-cat="simulation">
                 <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
                 <div class="proj-body">
-                    <div class="proj-top"><span class="proj-domain dom-auto">Automotive</span><span class="proj-num">01</span></div>
-                    <h3 class="proj-title">Turbo Boost Fault Diagnosis &amp; Repair</h3>
-                    <p class="proj-desc">Logged boost data with OBDeleven on a 2012 VW Passat TDI to investigate recurring underboost faults. Ruled out the turbo actuator, which tracked its command within 1%, and traced the cause to charge air leaks. Replaced both charge air hoses after checking fit with calipers. The first replacement raised peak boost from 1797 to 2114 hPa.</p>
-                    <div class="tags"><span class="tag">OBDeleven</span><span class="tag">Data Logging</span><span class="tag">Root Cause Analysis</span><span class="tag">Turbo Systems</span></div>
+                    <div class="proj-top"><span class="proj-domain dom-sim">Simulation</span><span class="proj-num">01</span></div>
+                    <h3 class="proj-title">OSCAR Digital Twin — MATLAB</h3>
+                    <p class="proj-desc">Worked in a four-person SFU team (MSE 281, December 2026) to build a MATLAB model of a lab cart held between two springs, from free-body diagram to equations of motion. Fitted on one lab trial, it predicted the second peak of a separate trial within 2.1% with stiff springs. With light springs the linear model missed by 24 to 45%, and adding dry friction cut its fit error by up to 62%.</p>
+                    <div class="tags"><span class="tag">MATLAB</span><span class="tag">System Modelling</span><span class="tag">Vibration</span><span class="tag">Model Validation</span></div>
                 </div>
             </div>
             <div class="proj-card fade-up" data-project="02" onclick="openProject('02')" data-cat="robotics">
@@ -324,13 +324,13 @@
                     <div class="tags"><span class="tag">C</span><span class="tag">SDL2</span><span class="tag">Linked List</span><span class="tag">State Machine</span><span class="tag">Dynamic Memory</span></div>
                 </div>
             </div>
-            <div class="proj-card fade-up" data-project="08" onclick="openProject('08')" data-cat="simulation">
+            <div class="proj-card fade-up" data-project="08" onclick="openProject('08')" data-cat="automotive">
                 <div class="proj-img"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1014" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>add photo</span></div>
                 <div class="proj-body">
-                    <div class="proj-top"><span class="proj-domain dom-sim">Simulation</span><span class="proj-num">08</span></div>
-                    <h3 class="proj-title">OSCAR Digital Twin — MATLAB</h3>
-                    <p class="proj-desc">Worked in a four-person SFU team (MSE 281, December 2026) to build a MATLAB model of a lab cart held between two springs, from free-body diagram to equations of motion. Fitted on one lab trial, it predicted the second peak of a separate trial within 2.1% with stiff springs. With light springs the linear model missed by 24 to 45%, and adding dry friction cut its fit error by up to 62%.</p>
-                    <div class="tags"><span class="tag">MATLAB</span><span class="tag">System Modelling</span><span class="tag">Vibration</span><span class="tag">Model Validation</span></div>
+                    <div class="proj-top"><span class="proj-domain dom-auto">Automotive</span><span class="proj-num">08</span></div>
+                    <h3 class="proj-title">Turbo Boost Fault: Data Logging &amp; Root Cause Analysis</h3>
+                    <p class="proj-desc">Treated recurring underboost on a 2012 VW Passat TDI as a measurement problem. Logged boost data with OBDeleven over full-throttle pulls and used it to isolate the cause. The turbo actuator tracked its command within 1%, which ruled it out and pointed to leaks in the charge air path. Replacing the first of two charge air hoses raised peak boost from 1797 to 2114 hPa, an 18% gain.</p>
+                    <div class="tags"><span class="tag">Data Logging</span><span class="tag">Root Cause Analysis</span><span class="tag">Test &amp; Measurement</span><span class="tag">OBDeleven</span></div>
                 </div>
             </div>
         </div>
@@ -450,11 +450,11 @@
     // Supported photo types: jpg, png, webp. Supported video: mp4.
     const projectData = {
         "01": {
-            domain: "Automotive", domainClass: "dom-auto",
-            title: "Turbo Boost Fault Diagnosis & Repair",
-            desc: "Logged boost data with OBDeleven on a 2012 VW Passat TDI to investigate recurring underboost faults. Ruled out the turbo actuator, which tracked its command within 1%, and traced the cause to charge air leaks. Replaced both charge air hoses after checking fit with calipers. The first replacement raised peak boost from 1797 to 2114 hPa.",
-            tags: ["OBDeleven","Data Logging","Root Cause Analysis","Turbo Systems"],
-            photos: ["media/01/boost.svg"],
+            domain: "Simulation", domainClass: "dom-sim",
+            title: "OSCAR Digital Twin — MATLAB",
+            desc: "Worked in a four-person SFU team (MSE 281, December 2026) to build a MATLAB model of a lab cart held between two springs, from free-body diagram to equations of motion. Fitted on one lab trial, it predicted the second peak of a separate trial within 2.1% with stiff springs. With light springs the linear model missed by 24 to 45%, and adding dry friction cut its fit error by up to 62%.",
+            tags: ["MATLAB","System Modelling","Vibration","Model Validation"],
+            photos: ["media/01/photo1.jpg","media/01/photo2.jpg","media/01/photo3.jpg","media/01/photo4.jpg","media/01/photo5.jpg"],
             videos: []
         },
         "02": {
@@ -506,11 +506,11 @@
                     videos: ["media/07/snake_ai_clip.mp4"]
         },
         "08": {
-            domain: "Simulation", domainClass: "dom-sim",
-            title: "OSCAR Digital Twin — MATLAB",
-            desc: "Worked in a four-person SFU team (MSE 281, December 2026) to build a MATLAB model of a lab cart held between two springs, from free-body diagram to equations of motion. Fitted on one lab trial, it predicted the second peak of a separate trial within 2.1% with stiff springs. With light springs the linear model missed by 24 to 45%, and adding dry friction cut its fit error by up to 62%.",
-            tags: ["MATLAB","System Modelling","Vibration","Model Validation"],
-            photos: ["media/08/photo1.jpg","media/08/photo2.jpg","media/08/photo3.jpg","media/08/photo4.jpg","media/08/photo5.jpg"],
+            domain: "Automotive", domainClass: "dom-auto",
+            title: "Turbo Boost Fault: Data Logging & Root Cause Analysis",
+            desc: "Treated recurring underboost on a 2012 VW Passat TDI as a measurement problem. Logged boost data with OBDeleven over full-throttle pulls and used it to isolate the cause. The turbo actuator tracked its command within 1%, which ruled it out and pointed to leaks in the charge air path. Replacing the first of two charge air hoses raised peak boost from 1797 to 2114 hPa, an 18% gain.",
+            tags: ["Data Logging","Root Cause Analysis","Test & Measurement","OBDeleven"],
+            photos: ["media/08/boost.svg"],
             videos: []
         }
     };
